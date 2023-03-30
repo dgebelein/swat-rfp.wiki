@@ -1,4 +1,4 @@
-# Software: Bibliotheken und Executables
+# Software - Bibliotheken und Executables
 
 ## Ausführbare Programme
 
