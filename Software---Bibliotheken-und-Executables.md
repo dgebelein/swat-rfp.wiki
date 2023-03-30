@@ -1,5 +1,3 @@
-# Software - Bibliotheken und Executables
-
 ## Ausführbare Programme
 
 
