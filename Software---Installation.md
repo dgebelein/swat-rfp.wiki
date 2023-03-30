@@ -1,24 +1,24 @@
 # Software-Installation
 
-### Systemvoraussetzungen
+## Systemvoraussetzungen
 
 Swat läuft unter Windows und benötigt das .NET-Framework in der Version 4.6 oder höher. Diese Software-Bibliothek ist Bestandteil des Windows-Betriebssystems ab Windows 10, so dass Swat hier ohne weitere Voraussetzungen laufen sollte. Ältere Windows-Installationen können eventuell auch noch mit Framework-Versionen vor 4.6 ausgestattet sein, sie lassen sich aber problemlos nachrüsten – wenden Sie sich gegebenenfalls an Ihren Systemadministrator.
 
-### Lokale Installation für einen einzelnen Nutzer
+## Lokale Installation für einen einzelnen Nutzer
 
 Swat braucht keine gesonderte Installationsroutine, »entzippen« Sie einfach die Datei »Swat.zip« in einen Ordner Ihrer Wahl. Ein Doppelklick auf »Swat.exe« startet dann das Programm.
 
-### Installation im Netz
+## Installation im Netz
 
 Auch hier besteht die Installation eigentlich nur aus dem Auspacken der »Zip-Datei« in einen Netzwerkordner, wobei der vorgesehene Nutzerkreis natürlich die Berechtigungen »Lesen« und »Ausführen« für den Share erhalten muss.
 
 Nachdem die Programmdateien im Netz zur Verfügung gestellt wurden, ist noch zu unterscheiden, ob die Swat-Arbeitsdaten und -Ergebnisse privat und lokal für jeden einzelnen Nutzer bleiben oder ob alle Nutzer die Daten gemeinsam einsehen (und bearbeiten) können sollen:
 
-##### 1. Programm im Netz - Daten lokal für einzelne Nutzer:
+#### 1. Programm im Netz - Daten lokal für einzelne Nutzer:
 
 In diesem Fall ist keine weitere Aktion nötig. Swat generiert beim ersten Programmstart im lokalen Benutzerordner ein Arbeitsverzeichnis, in das es seine Daten ablegt. (Die Schaltfläche Arbeitsordner mit Explorer öffnen im Menüpunkt Projekt öffnet dieses Verzeichnis.)
 
-##### 2. Programm im Netz - Daten gemeinsam im Netz nutzen:
+#### 2. Programm im Netz - Daten gemeinsam im Netz nutzen:
 
 Hier ist zunächst ein Netzwerk-Share mit den Berechtigungen »Lesen« und »Schreiben« für den vorgesehenen Nutzerkreis einzurichten.
 
@@ -67,5 +67,5 @@ Der Experimentiermodus ist für Nutzer, die sich für die Modellierung an sich i
 
 Am einfachsten übergeben Sie den Parameter, indem Sie eine Verknüpfung auf dem Desktop generieren und in deren Eigenschaften-Dialog im Eingabefeld »*Ziel*« hinter den Aufrufpfad den Parameter schreiben (also »...Swat.exe -e« oder »...Swat.exe -x«).
 
-![](img/desktop-link.png)
+![](https://github.com/dgebelein/swat-rfp/blob/master/img/desktop-link.png)
 
