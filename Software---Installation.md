@@ -47,7 +47,7 @@ Gehen Sie dafür in den Ordner, der die Swat-Programmdateien enthält und öffne
 
 
 
-## Startparameter und Funktionalitätsmodus
+## Aufrufparameter und Funktionalitätsmodus
 
 Swat kennt drei Betriebsmodi, die sich durch verschiedene Funktionalitäten auszeichnen. Ein optionaler Parameter, der beim Programmstart übergeben wird, entscheidet über den Funktionalitätsmodus: 
 
@@ -68,7 +68,8 @@ Der Experimentiermodus ist für Nutzer, die sich für die Modellierung an sich i
 
 ***
 
-Am einfachsten übergeben Sie den Parameter, indem Sie eine Verknüpfung auf dem Desktop generieren und in deren Eigenschaften-Dialog im Eingabefeld »*Ziel*« hinter den Aufrufpfad den Parameter schreiben (also »...Swat.exe -e« oder »...Swat.exe -x«).
+Am einfachsten übergeben Sie den Parameter, indem Sie eine Verknüpfung auf dem Desktop generieren und in deren Eigenschaften-Dialog im Eingabefeld »Ziel« hinter den Aufrufpfad den Parameter schreiben (also »...Swat.exe -e« oder »...Swat.exe -x«).
+
 
 ![](https://github.com/dgebelein/swat-rfp/blob/master/img/desktop-link.png)
 
