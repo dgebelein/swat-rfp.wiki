@@ -4,6 +4,7 @@ Mithilfe spezieller **Anweisungen in den Projektnotizen** lassen  sich Markierun
 
 
 Die Markierungen bestehen aus schmalen vertikalen Balken auf der Zeitachse. Was die einzelnen Markierungen bedeuten, wird als Tooltip eingeblendet, wenn man den Mauszeiger über den Titel der Grafik  bewegt.
+
 Eine Markierung wird erzeugt durch eine Datumsangabe, dem ein 'Pipe'-Zeichen ("|") vorangeht. Die Datumsangabe hat das Format TT.MM.  und darf keine Leerzeichen enthalten.
 
 Beispiel Projektnotizen mit Markierungsanweisungen:
