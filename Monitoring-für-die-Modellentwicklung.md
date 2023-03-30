@@ -20,7 +20,7 @@ Ein "Populationsmonitoring", wie es für die Modellevaluierung in der Entwicklun
 
 ## Worauf kommt es beim Vergleich der Kurven an?
 
-Die Kurvenverläufe von realem und virtuellem Monitoring sollten formhomogen sein, d. h.
+Die Kurvenverläufe von realem und prognostizietem Monitoring sollten formhomogen sein, d. h.
 
 - Beginn und Ende der Generationen, sowie die *Lage* der Peaks sind wichtig
 
