@@ -20,7 +20,7 @@ Ein "Populationsmonitoring", wie es für die Modellevaluierung in der Entwicklun
 
 ## Worauf kommt es beim Vergleich der Kurven an?
 
-Die Kurvenverläufe von realem und prognostizietem Monitoring sollten formhomogen sein, d. h.
+Reales und prognostiziertes Monitoring werden in _Swat_ im Menüpunkt "Vergleich/Prognose", sowie in den Tools zur Modellentwicklung _SwopCompare_ und _SwopReview_ als Kurvenverlauf zum visuellen Vergleich gegenübergestellt. Dabei kommt es darauf an, dass die beiden Kurven möglichst **formhomogen** sind, d. h.
 
 - Beginn und Ende der Generationen, sowie die *Lage* der Peaks sind wichtig
 
