@@ -1,4 +1,4 @@
-Die Flugaktivität kann mit Gelbschalen überwacht werden. Weil adulte Kohlfliegen leicht mit anderen Blumenfliegen zu verwechseln sind, ist jedoch die Erfassung der Eiablage ratsam.
+Die Flugaktivität kann mit Gelbschalen überwacht werden. Weil adulte Kohlfliegen leicht mit anderen Blumenfliegen zu verwechseln sind, ist jedoch die Erfassung der Eiablage zu empfehlen.
 
 Für die Eiablage landet das Fliegenweibchen auf der Pflanze und läuft auf ihr abwärts bis es in Kontakt mit dem Boden kommt. Dort, im Idealfall am Wurzelhals, legt es die Eier ab. 
 
