@@ -5,7 +5,7 @@ Nun sind Einzelschicksale von Fliegen aber keine Informationen, die für die Pra
 
 Der Statusbericht  eines Individuums besteht daraus, dass es sich an jedem Tag seiner Existenz in eine Art Strichliste mit Feldern für Entwicklungsstadium, Generationenzugehörigkeit und physiologisches Alter einträgt.  Diese 'Strichliste' ist die Datengrundlage für alle weiteren Berechnungen und Darstellungen. Sie wird zunächst in zwei Matrizen (Tabellen) aufgeteilt, die weiteren Verarbeitungsschritten zugeführt werden. Beide Matrizen lassen sich auch als Datei zur Ansicht in diversen Tabellenkalkulationen speichern:
 
-## 1. Populationsmatrix
+## Populationsmatrix
 
 Die Matrix enthält für jede Kombination aus Entwicklungsstadium und Generation eine Spalte und für jeden Kalendertag eine Zeile. Die Zellinhalte repräsentieren Individuenzahlen. Der Tabelle lässt sich also für jeden Kalendertag entnehmen, wieviele Eier, Larven, usw. für erste, zweite, dritte, usw. Generation errechnet wurden. Die bei der Simulation entstandene Rohdatenmatrix hat zunächst noch einen begrenzten Informationsgehalt, weil sich die Zahlen für die Generationen um (unrealistische) Größenordnungen unterscheiden können. Nach einem [[Normalisierungsprozess](https://github.com/dgebelein/swat-rfp/wiki/_new)](), der die Individuenzahlen der einzelnen Generationen egalisiert, lassen sich der Matrix aber schon die wesentlichen chronologischen Informationen wie Beginn, Höhepunkt und Ende der Generationen entnehmen. Ein weiterer Arbeitsschritt, die [[Quantifizierung](https://github.com/dgebelein/swat-rfp/wiki/_new)]() mithilfe realer Monitoringdaten, skaliert die Zahlen anschließend generationenspezifisch so, dass Berechnungen und reales Monitoring direkt miteinander vergleichbar sind. Erst jetzt ist der Output evaluierbar und für Prognosen und Modelloptimierung zu gebrauchen.
 
@@ -30,7 +30,7 @@ ergänzende Anmerkungen:
 
 
 
-## 2. Altersklassenmatrix
+## Altersklassenmatrix
 
 Die Matrix enthält, mit einer Zeile pro Kalendertag, für jedes Entwicklungsstadium vom Ei bis zur adulten Fliege zehn (für Eier nur fünf) Spalten, die die gesamte Entwicklung des jeweiligen Stadiums in gleich große Abschnitte einteilen . Die Zellinhalte sind dann die Anzahl der Individuen, die sich einem bestimmten Entwicklungsstadium und biologische Alter befinden. Jede Zeile ist also eine Momentaufnahme der Altersstruktur der Population für einen Termin. Weil es sich hier um normalisierte und nicht um kalibrierten Individuenzahlen (siehe oben) handelt, liegt der Informationsgehalt der Zahlen nicht in ihrem absoluten Wert, sondern in ihrer Relation zueinander.
 
