@@ -1,4 +1,4 @@
-# Markierungen in Grafiken von Monitoringdaten einfügen
+# Markierungen in Grafiken von Monitoringdaten
 
 Mithilfe spezieller **Anweisungen in den Projektnotizen** lassen  sich in die Grafiken mit Monitoringdaten Markierungen  einfügen. (Menüpunkte "Monitoring" und "Vergleich/Prognose" in *Swat*, sowie die in die entsprechenden Visualisierungen von *SwopReview* und *SwopCompare*). Die Projektnotizen sind in *Swat* jederzeit über eine Schaltfläche oder ein Contextmenü zu erreichen.
 
