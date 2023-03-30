@@ -18,4 +18,3 @@ Monitoring:
 Beginn Rapsblüte: |25.4.
 ```
 ![Grafik mit Markierungen](https://github.com/dgebelein/swat-rfp/blob/master/img/markierungen.png)
-<img src="[.\pictures\markierungen.png](https://github.com/dgebelein/swat-rfp/blob/master/img/markierungen.png)****" style="zoom: 50%;" />
