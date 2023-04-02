@@ -11,7 +11,7 @@ Wo die Swat-Arbeitsdaten gespeichert werden, hängt davon ab, wie  Swat installi
 Swat generiert beim ersten Programmstart im lokalen Benutzerordner ein Arbeitsverzeichnis, in das es seine Daten ablegt. Der Pfad kann - abhängig von der Betriebssystemversion  - in etwa so lauten:" C:\Users\\*MeinName*\AppData\Roaming\swat".
 
 **2. Installation im Netz für gemeinsam genutzte Daten**
-Hier liegen die Arbeitsdaten auf dem Netzwerkshare, der  in der Swat-Konfigurationsdatei eingetragen ist (siehe hierzu: [Software-Installation](https://github.com/dgebelein/swat-rfp/wiki/Swat:-Software-Installation))
+Hier liegen die Arbeitsdaten auf dem Netzwerkshare, der  in der Swat-Konfigurationsdatei eingetragen ist (siehe hierzu: [Software-Installation](Swat:-Software-Installation))
 
 
 
