@@ -12,15 +12,15 @@ Bei der Interpretation von Fallenfängen sind stets folgende Punkte zu berücksi
 
 **1. Wetter während eines Monitoring-Intervalls**
 
-Es besteht ein grundsätzlicher Unterschied, ob man beim Monitoring Tiere direkt an der Pflanze zählt oder ob Fallenfängen ausgewertet werden. Fallenfänge sind immer auch von der Aktivität der Tiere abhängig:
+Es besteht ein grundsätzlicher Unterschied, ob man beim Monitoring Tiere direkt an der Pflanze zählt oder ob Fallenfänge ausgewertet werden. Fallenfänge sind immer auch von der Aktivität der Tiere abhängig:
 
-- Wenn man  beispielsweise Läuse, Schmetterlingslarven oder Weiße Fliegen direkt an der Pflanze zählt, so wird man unabhängig vom Wetter zum gleichen Ergebnis kommen und so einen Eindruck von der Population erhalten. 
+- Wenn man  beispielsweise Läuse, Schmetterlingslarven oder Weiße Fliegen direkt an der Pflanze zählt, so wird man unabhängig vom Wetter zum gleichen Ergebnis kommen können und so einen Eindruck von der Population erhalten. 
 - Ganz anders sieht es aus, wenn mit Fallen gearbeitet wird: Verkriechen sich die Tiere bei Sturm, Regen und Kälte an geschützten Orten, werden sie nicht in die Fallen geraten (und auch keine Eier ablegen). Aber schon der nächste Wetterumschwung kann die Fangzahlen wieder in die Höhe treiben, ohne dass sich an der Population viel verändert hat.
 
  **2. Abstand zwischen den Monitoring-Terminen**
 
 Natürlich sollten größere Abstände zwischen den Kontrollterminen auch höhere Fangzahlen zur Folge haben. Wenn die Kontrollintervalle nicht gleich lang sind, muss dies berücksichtigt werden. 
-Speziell für die Eiablagen der Kohlfliege gilt zusätzlich, dass auch bei konstant wöchentlichen Abständen, die erfassten Zahlen nicht unbedingt die Eiablage der letzten Woche repräsentieren müssen, weil die Entwicklungsdauer der Kohlfliegeneier bei optimalen Temperaturen nur 3 bis 4 Tage beträgt und die bereits geschlüpften Larven nicht mehr gefunden werden. Die effektive Fangperiode erstreckt sich hier also in Wirklichkeit (wetterabhängig) über 3 bis 7 Tage.  
+Speziell für die Eiablagen der Kohlfliege gilt zusätzlich, dass auch bei konstant wöchentlichen Abständen, die erfassten Zahlen nicht unbedingt die Eiablage der ganzen letzten Woche repräsentieren müssen, weil die Entwicklungsdauer der Kohlfliegeneier bei optimalen Temperaturen nur 3 bis 4 Tage beträgt und die bereits geschlüpften Larven nicht mehr gefunden werden. Die effektive Fangperiode erstreckt sich hier also in Wirklichkeit (wetterabhängig) über 3 bis 7 Tage.  
 
 **3. Ereignisse in der Nachbarschaft**
 
