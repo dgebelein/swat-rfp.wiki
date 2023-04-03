@@ -5,16 +5,20 @@ Die Kleine Kohlfliege (Delia radicum) ist der wichtigste und zugleich weitverbre
 Lebenszyklus einer Gemüsefliege mit Überdauerungsstadien (in ovaler Umrandung)
 
 ## Entwicklungsstadien
-### Eier
+**Eier**
+
 Die weiblichen Fliegen beginnen nach der Präovipositionsphase mit der Eiablage, die sich über mehrere Wochen erstrecken kann. Die weißen, länglichen, ca. 1 mm langen Eier werden gewöhnlich an oder in die Nähe des Wurzelhalses, in Ausnahmefällen (z.B. bei Rosenkohl und Chinakohl) auch an höher gelegene Stellen der Pflanze abgelegt. Die Eier sind sehr empfindlich gegenüber Trockenheit.
 
-### Larven
+**Larven**
+
 Die gelblich-weißen, bis zu 9 mm langen Maden fressen zunächst an Wurzelhaaren, später an den Wurzeln oder im Strunk. Teilweise kommt auch Fraß an oberirdischen Pflanzenteilen vor.
 
-### Puppen
+ **Puppen**
+
 Die Tönnchenpuppe ist braun-glänzend und ca. 6 mm lang. Die Verpuppung findet in den oberen Bodenschichten (5 - 20 cm) oder in der Wurzel statt. Kohlfliegen überwintern als Puppen. Die Winterruhe (Diapause) wird durch die Tageslänge und niedrige Temperaturen ausgelöst. Hohe Temperaturen im Sommer können eine Ruhephase bewirken (Aestivation).
 
-### Fliegen
+**Fliegen**
+
 Adulte Fliegen sind grau und besitzen auf dem Thorax drei dunkle Streifen. In ihrem Aussehen ähneln sie Stubenfliegen, sind mit ca. 6 mm Länge jedoch etwas kleiner als diese. Ihre Hauptnahrung ist Nektar von Blütenpflanzen. Die Fliegen sind sehr mobil und können auf der Suche nach Wirtspflanzen, angelockt von ihrem Duft, mehrere Kilometer zurücklegen.
 
 ## Wirtspflanzenkreis
