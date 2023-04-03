@@ -36,5 +36,14 @@ Obwohl auch der Flug mit Gelbschalen überwacht werden kann, ist die Erfassung d
 
 Für die Befallsermittlung sind 10 Pflanzen nötig, Pflanzenschutzmaßnahmen nach Schadschwellen erfordern 25 Pflanzen: an 5 Kontrollpunkten sind jeweils 5 aufeinanderfolgenden Pflanzen zu beproben. Die Kontrolle sollte 2- bis 3-mal pro Woche erfolgen. In der Literatur werden als Schadschwellen 10 Eier/Pflanze in den ersten 10 Tagen bzw. 20 Eier/Pflanze in den ersten 20 Tagen nach der Pflanzung angegeben. Die Schwellenwerte sind als Richtwerte anzusehen und müssen den verschiedenen Bedingungen vor Ort, wie z.B. Sorte, Produktionsziel, Bewässerungsmöglichkeit usw. angepasst werden. 3 bis 4 Wochen nach der Pflanzung sollte bei wüchsigem Wetter die kritische Phase überwunden sein und ein weiterer Befall ohne Ertragseinbußen überstanden werden können. Bei der Befallsermittlung ist zu berücksichtigen, dass die Randreihen meist stärker befallen werden.
 
-Ein Monitoring, das für die Modell-Kalibrierung und damit zum Berechnen quantitativer Befallsprognosen und für die Modell-Evaluierung genutzt werden soll, unterscheidet sich in einigen Punkten von einem bloßen Befallsmonitoring.Lesen Sie hierzu auch die Seiten [Monitoring für Modellkalibrierung](Monitoring-für-Modellkalibrierung)
-und [Monitoring für Modellentwicklung](Monitoring-für-Modellentwicklung)
+Ein Monitoring, das für die Modell-Kalibrierung und damit zum Berechnen quantitativer Befallsprognosen und für die Modell-Evaluierung genutzt werden soll, unterscheidet sich in einigen Punkten von einem bloßen Befallsmonitoring.Lesen Sie hierzu auch die Seiten
+ [Monitoring für Modellkalibrierung](Monitoring-für-Modellkalibrierung)
+und
+ [Monitoring für Modellentwicklung](Monitoring-für-Modellentwicklung)
+
+
+## Vorbeugung und Bekämpfung
+ - Ausreichende Beregnung in Trockenperioden vermindert Ertragseinbußen.
+ - Abdecken mit Kulturschutznetzen während der Anzucht bzw. in den ersten 4 Wochen nach der Pflanzung. 
+ - Pflanzung möglichst nach dem Eiablagehöhepunkt einer Generation.
+ - Chemische Bekämpfung: siehe Pflanzenschutzmittelverzeichnis
