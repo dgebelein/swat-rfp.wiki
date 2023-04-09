@@ -30,5 +30,5 @@ Gemüsefliegen sind mobile Tiere. Wenn die Fläche, auf der das Monitoring statt
 
 **Deshalb bitte unterscheiden:** 
 
-1. Fallenfänge als Grundlage für Schadschwellen sind o.K. Hier geht es um die Ermittlung des Gefährdungspotentials für einen Pflanzenbestand, das bei einer niedrigen Aktivität der Tiere und geringerer Attraktivität der Pflanzen ja auch kleiner ist.
-2. Fallenfänge zum Zweck der Eruierung einer Population müssen immer unter Berücksichtigung von Randbedingungen, Witterung und Attraktivität der Fallen interpretiert werden, der Informationsgehalt der Rohdaten ist nur gering.
+1. Reine Fangzahlen als Grundlage für Schadschwellen sind o.K. Hier geht es um die Ermittlung des Gefährdungspotentials für einen Pflanzenbestand, das bei einer niedrigen Aktivität der Tiere und geringerer Attraktivität der Pflanzen ja auch kleiner ist.
+2. Fangzahlen zum Zweck der Eruierung einer Population müssen immer unter Berücksichtigung von Randbedingungen, Witterung und Attraktivität der Fallen interpretiert werden, der Informationsgehalt der Rohdaten ist nur gering.
