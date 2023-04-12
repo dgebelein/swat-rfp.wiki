@@ -1,9 +1,9 @@
-Die Programme der Swop-Familie ( "*Swop*". "*SwopReview*", und "*SwopCompare*") nutzen  Wetter-, Monitoringdaten  und Projektnotizen als Dateninput gemeinsam mit Swat.  All diese Dateien werden in einer vorgegebenen Verzeichnisstruktur mit dem Swat-Arbeitsordner als definiertem Ausgangspunkt erwartet. Dies erleichtert die Interaktion mit den Programmen und das Erstellen von Anweisungs-Scripts,  weil keine expliziten Verzeichnispfade mehr angegeben werden müssen.
+Die Programme der Swop-Familie ( "*Swop*". "*SwopReview*", und "*SwopCompare*") nutzen  Wetter-, Monitoringdaten  und Projektnotizen als Dateninput gemeinsam mit Swat.  All diese Dateien werden in einer vorgegebenen Verzeichnisstruktur mit dem Swat-Arbeitsordner als definiertem Ausgangspunkt erwartet.(Lesen Sie hierzu auch[Swat Installation](Swat: Softwareinstallation)  Dies erleichtert die Interaktion mit den Programmen und das Erstellen von Anweisungs-Scripts,  weil keine expliziten Verzeichnispfade mehr angegeben werden müssen.
 Allerdings müssen sich auch alle Programme über diesen Ausgangspunkt einig sein:
 
-##### 1. Wenn Swat für einen einzelnen Nutzer eingerichtet wurde, verwenden auch die Swop-Programme die Default-Einstellungen und es ist keine weitere Aktion notwendig.
+Wenn Swat für einen einzelnen Nutzer eingerichtet wurde, verwenden auch die Swop-Programme die Default-Einstellungen und es ist keine weitere Aktion notwendig.
 
-##### 2. Wurde Swat dagegen so installiert, dass die Daten gemeinsam im Netz genutzt werden , müssen auch die Swop-Programme über den Netzwerk-Share informiert werden, der als Arbeitsordner dient.
+Wurde Swat dagegen so installiert, dass die Daten gemeinsam im Netz genutzt werden , müssen auch die Swop-Programme über den Netzwerk-Share informiert werden, der als Arbeitsordner dient.
 
 Für Swat ist in diesem Fall  der Pfad des Arbeitsordners der Datei "Swat.exe.config"  im Abschnitt "DataFolder" hinterlegt.  Sie finden diese Datei im Programmverzeichnis und können sie mit einem Texteditor, wie  z. B. dem Windows Editor öffnen. Die "Swop"-Programme haben jedoch keinen Zugriff auf diese Datei und benötigen deshalb ein gesondertes Konfigurations-File.
 
