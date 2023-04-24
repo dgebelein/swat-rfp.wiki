@@ -17,6 +17,7 @@ Ein "Populationsmonitoring", wie es für die Modellevaluierung in der Entwicklun
 - sorgfältige Dokumentation der Rand- und Rahmenbedingungen (auch auf Anbau und Aktionen in der Nachbarschaft achten)
 - bei der Kohlfliege:  'Sandmethode' statt  Filzringe und nicht in einer Kultur mit aufliegenden Blättern (siehe auch [Monitoring für Modellkalibrierung](Monitoring-für-Modellkalibrierung))
 - bei der Möhrenfliege: Für die erste Generation können Klebetafeln in der umliegenden Vegetation nützlich sein (siehe auch [Biologie Möhrenfliege](Biologie-Möhrenfliege))
+- **ganz wichtig:** fassen Sie nicht die Monitoringdaten verschiedener Standorte zu einem Datensatz zusammen
 
 ## Worauf kommt es beim Vergleich der Kurven an?
 
