@@ -8,10 +8,10 @@
 ## Programm-Oberfläche und Bedienkonzept (Benutzerschnittstelle)
 
 ### Laden des Befehls-Scriptes
-"Load Command-File" lädt ein Anweisungs-Script. Dieses muss vorher mit einem Editor erstellt worden sein (siehe weiter unten). Die im Skript definierten Datensätze sind anschließend auf der linken Seite  auswählbar. Es ist immer genau ein Datensatz aktiv - seine Resultate sind auf der rechten Seite dargestellt. Zwischen den Datensätzen wird mit einem einfachen Mausklick umgeschaltet.
+"Load Command-File" lädt ein Anweisungs-Skript. Dieses muss vorher mit einem Editor erstellt worden sein (siehe weiter unten). Die im Skript definierten Datensätze sind anschließend auf der linken Seite  auswählbar. Es ist immer genau ein Datensatz aktiv - seine Resultate sind auf der rechten Seite dargestellt. Zwischen den Datensätzen wird mit einem einfachen Mausklick umgeschaltet.
 
 ### Visualisierung der Datensätze 
-Der Inhalt der Grafik auf der rechten Seite  hängt davon ab,  ob das Script für einen Datensatz Modellszenarien enthält oder nicht: 
+Der Inhalt der Grafik auf der rechten Seite  hängt davon ab,  ob das Skript für einen Datensatz Modellszenarien enthält oder nicht: 
 
 - Im einfachen Fall **ohne Szenarien** sind die Trends von Monitoring  und Modell-Prognose (als 'Default' mit den voreingestellten Modellparametern) zu sehen.
 - **mit Szenarien** (die durch zusätzliche Parameter-Dateien im Script definiert sind) enthält die Grafik für jedes Szenario einen weiteren Trend mit der entsprechenden Prognose.
