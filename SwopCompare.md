@@ -73,7 +73,7 @@ Leerzeilen werden einfach übergangen, ein doppeltes Minus (also "--")  am Zeile
 
 Das Skript wird strukturiert durch in eckigen Klammern stehende Anweisungen, die die darauf folgenden Zeilen einleiten:
 
-#### [Model]  
+**[Model]**  
 
 muss die erste Anweisung im Skript sein und kennzeichnet das Fliegenmodell:
 
@@ -81,7 +81,7 @@ muss die erste Anweisung im Skript sein und kennzeichnet das Fliegenmodell:
 - pr = Möhrenfliege
 - da = Zwiebelfliege
 
-#### [Set]
+**[Set]**
 
 Kennzeichnet den Beginn eines neuen **Datensatzes**.
 
