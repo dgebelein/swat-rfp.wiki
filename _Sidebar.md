@@ -6,5 +6,5 @@
 * Anmerkungen zum Monitoring
    * [Kohlfliegenmonitoring für die Modellkalibrierung](https://github.com/dgebelein/swat-rfp/wiki/Kohlfliegenmonitoring-f%C3%BCr-Modellkalibrierung)
    * [Monitoring für Modellentwicklung](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Zwiebelfliege)
-   * [Vorsicht bei der Interpretation von Fallenfängen](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Zwiebelfliege)
+   * [Vorsicht bei der Interpretation von Fallenfängen](https://github.com/dgebelein/swat-rfp/wiki/Vorsicht-bei-der-Interpretation-von-Fallenf%C3%A4ngen)
 
