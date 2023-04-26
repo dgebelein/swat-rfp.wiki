@@ -11,7 +11,7 @@ Wo die Swat-Arbeitsdaten gespeichert werden, hängt davon ab, wie  Swat installi
 Swat generiert beim ersten Programmstart im lokalen Benutzerordner ein Arbeitsverzeichnis, in das es seine Daten ablegt. Der Pfad kann - abhängig von der Betriebssystemversion  - in etwa so lauten:" C:\Users\\*MeinName*\AppData\Roaming\swat".
 
 **2. Installation im Netz für gemeinsam genutzte Daten**
-Hier liegen die Arbeitsdaten auf dem Netzwerkshare, der  in der Swat-Konfigurationsdatei eingetragen ist (siehe hierzu: [Software-Installation](./Swat:-Software-Installation))
+Hier liegen die Arbeitsdaten auf dem Netzwerkshare, der  in der Swat-Konfigurationsdatei eingetragen ist (siehe hierzu: [Software-Installation](./Software-Installation))
 
 
 
@@ -20,19 +20,15 @@ Hier liegen die Arbeitsdaten auf dem Netzwerkshare, der  in der Swat-Konfigurati
 
 
 ## Die Ordner im Swat-Datenverzeichnis
+Beim ersten Programmstart generiert Swat in seinem Datenverzeichnis eine Reihe von Ordnern, in denen es seine Daten organisiert
 
-**.\Weather**
-Der Ordner wird automatisch erzeugt und enthält zwei weitere Unterverzeichnisse für die Aufbereitung von Wetterdaten:
+ *  "**Weather**": enthält zwei weitere Unterverzeichnisse für die Aufbereitung von Wetterdaten:
+    - "Weather\Work": Arbeitsverzeichnis für temporäre Dateien beim Import von DWD-Wetterdaten - der Ordner sollte meistens leer sein.
+    - "Weather\Mes":  enthält Zeitreihen mit Messdaten vom Wetterdienst. Die Dateien werden beim Wetterdatenimport verwendet  und  sind nur mit spezieller Software  einsehbar.
 
-- ".\Weather\Work": Arbeitsverzeichnis für temporäre Dateien beim Import von DWD-Wetterdaten - der Ordner sollte meistens leer sein.
+*  "**Reports**": Speicherort für  Protokolle, die im erweiterten- und im Experten-Modus erzeugt werden können.
 
-- ".\Weather\Mes":  enthält Zeitreihen mit Messdaten vom Wetterdienst. Die Dateien werden beim Wetterdatenimport verwendet  und  sind nur mit spezieller Software  einsehbar.
-
-**.\Reports**
- Speicherort für  Protokolle, die im erweiterten- und im Experten-Modus erzeugt werden können.
-
-**.\Swop** 
-Arbeitsverzeichnis für das [KI Modul zur Modellentwicklung](). 
+*  "**Swop**": Arbeitsverzeichnis für das [KI Modul zur Modellentwicklung](). 
 
 
 
