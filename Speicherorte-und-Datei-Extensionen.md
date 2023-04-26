@@ -42,5 +42,13 @@ Beim ersten Programmstart generiert Swat in seinem Datenverzeichnis eine Reihe v
 | **.swat-par**                       | Parameterdatei.  Die internen Berechnungen der  Modelle lassen sich über von außen zugängliche Modellparameter steuern. Das Bearbeiten dieser Dateien sollte Modellierern und dem KI Modul zur Modellentwicklung vorbehalten bleiben. (siehe hierzu auch [Modellparameter]()) |
 | **.txt**                            | Notizen. Für optionale Projektnotizen generiert Swat eine Textdatei mit dem Namen des Projektes und angehängtem "-notes.text". Sie können mit diesen Projektnotizen auch Markierungen in die Swat-Visualisierungen einfügen. (siehe hierzu auch [Einfügen von Markierungen]()) |
 
+
 ## Datei-Typen und Extensionen im Swop-Datenverzeichnis
+
+| Extension | Datei-Inhalt                                                 |
+| --------- | ------------------------------------------------------------ |
+| .swat-par | Parameterdatei. SwopCompare erwartet seine Parameterdefinitionen für die Modell-Szenarien im Swop-Ordner, der optionale Parameterexport durch SwopReview speichert seine Parameterdefinitionen  ebenfalls hier. |
+| .swop     | Anweisungsskript für Swop, dem KI-Modul zur Modellentwicklung und -optimierung |
+| .swp-log  | Von Swop erzeugte Protokolldatei, wird von SwopReview  geladen und visualisiert |
+| .swat-cmp | Anweisungsskript für SwopCompare, dem Visualisierungs-Tool zum Vergleich verschiedener Datensätze und Modell-Szenarien |
 
