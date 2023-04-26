@@ -42,5 +42,5 @@ Beim ersten Programmstart generiert Swat in seinem Datenverzeichnis eine Reihe v
 | **.swat-par**                       | Parameterdatei.  Die internen Berechnungen der  Modelle lassen sich über von außen zugängliche Modellparameter steuern. Das Bearbeiten dieser Dateien sollte Modellierern und dem KI Modul zur Modellentwicklung vorbehalten bleiben. (siehe hierzu auch [Modellparameter]()) |
 | **.txt**                            | Notizen. Für optionale Projektnotizen generiert Swat eine Textdatei mit dem Namen des Projektes und angehängtem "-notes.text". Sie können mit diesen Projektnotizen auch Markierungen in die Swat-Visualisierungen einfügen. (siehe hierzu auch [Einfügen von Markierungen]()) |
 
-
+## Datei-Typen und Extensionen im Swop-Datenverzeichnis
 
