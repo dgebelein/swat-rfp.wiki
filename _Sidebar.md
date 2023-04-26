@@ -1,9 +1,9 @@
 * [Home](https://github.com/dgebelein/swat-rfp/wiki/Home)
 
 * Installation und Technisches
-  * [Software-Installation](https://github.com/dgebelein/swat-rfp/wiki/Swat:-Software-Installation)
+  * [Installation](https://github.com/dgebelein/swat-rfp/wiki/Software-Installation)
   * [Software: Bibliotheken und Executables](https://github.com/dgebelein/swat-rfp/wiki/Software---Bibliotheken-und-Executables)
-  * [Speicherorte und Datei-Extensionen](https://github.com/dgebelein/swat-rfp/wiki/Swat:-Speicherorte-und-Datei-Extensionen)
+  * [Speicherorte und Datei-Extensionen](https://github.com/dgebelein/swat-rfp/wiki/Speicherorte-und-Datei-Extensionen)
 * Biologisches
   * [Biologie Kohlfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Kohlfliege)
   * [Biologie Möhrenfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-M%C3%B6hrenfliege)
