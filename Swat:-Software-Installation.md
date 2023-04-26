@@ -22,27 +22,22 @@ In diesem Fall ist keine weitere Aktion nötig. Swat generiert beim ersten Progr
 Hier ist zunächst ein Netzwerk-Share mit den Berechtigungen »Lesen« und »Schreiben« für den vorgesehenen Nutzerkreis einzurichten.
 
  Anschließend muss dieses Verzeichnis in der Swat-Konfigurationsdatei eingetragen werden:
-Gehen Sie dafür in den Ordner, der die Swat-Programmdateien enthält und öffnen Sie die Datei »Swat.exe.config« mit einem Text-Editor (z. B. Notepad). Suchen Sie den Abschnitt
+Starten Sie einen Text-Editor (z. B. Notepad) und geben Sie dort ein:
+ 1. Zeile: "[SwatDir]"
+ 2. Zeile: den Pfad des Netzwerk-Shares 
+
+Speichern Sie diese Textdatei im Ordner,der die Swat-Programmdateien enthält unter den Namen "Swat.cfg"
+
+Der Inhalt der Swat-Konfigurationsdatei  könnte also wie folgt aussehen:
+```
+[SwatDir]
+\\MeinServer\SwatDaten
 
 ```
-<setting name="DataFolder" serializeAs="String">
- 	<value />
-</setting>
 
-```
-
-… und tragen Sie den Namen des Netzwerkshares ein. 
+ 
 
 
-
-
- Wenn der eingerichtete Share  »\\\\MeinServer\PublicSwatData« ist,  muss der Abschnitt genau so aussehen:
-
-```
-<setting name="DataFolder" serializeAs="String">
-   <value>\\MeinServer\PublicSwatData</value>
-</setting>
-```
 
 
 
