@@ -5,7 +5,7 @@
 - Für jeden Datensatz werden die Trendkurven von realem Monitoring und Modellberechnungen gegenübergestellt.
 - Optionale zusätzliche Parametersätze definieren verschiedene Modell-Szenarien. Die Ergebnisse lassen sich anschließend direkt miteinander vergleichen.
 
-![SwopCompare](https://github.com/dgebelein/swat-rfp/blob/master/img/swopcompare.png)
+![SwopCompare](https://github.com/dgebelein/swat-rfp/blob/master/img/swop-compare.png)
 ## Programm-Oberfläche und Bedienkonzept (Benutzerschnittstelle)
 
 ### Laden des Befehls-Scriptes
