@@ -102,8 +102,8 @@ Die Anzahl der Szenarien pro Datensatz ist nicht limitiert, das Umschalten zwisc
 
 Alle Dateireferenzen im Skript bestehen aus vollständigen Dateinamen mit Dateiextensionen, jedoch **ohne Verzeichnispfade**. Die Dateien werden an vorgegebenen Orten erwartet: 
 
-- SwopCompare verwendet exakt dieselben **Wetter- und Monitoringdaten** wie Swat. Diese werden deshalb im **Swat**-Arbeitsordner (siehe auch "Konfiguration" ganz oben) erwartet. 
-- die **Parameter-Dateien** zum Vergleich von Modell-Szenarien müssen sich dagegen im **Swop**-Arbeitsordners  befinden.
+- SwopCompare verwendet exakt dieselben **Wetter- und Monitoringdaten** wie Swat. Diese werden deshalb im **Swat**-Arbeitsordner  erwartet 
+- die **Parameter-Dateien** zum Vergleich von Modell-Szenarien müssen sich dagegen im **Swop**-Arbeitsordners (einem Unterverzeichnis des Swat-Arbeitsordners) befinden.
 
 ### ein einfaches Skript zum Sichten von Datensätzen (ohne Szenarien)
 
@@ -130,7 +130,7 @@ dr
 
 ```
 
-### ein Skript zum Vergleich verschiedener Modell-Szenarien
+### ein Skript mit mehreren Datensätzen und Vergleich verschiedener Modell-Szenarien
 
 ```
 [Model]
@@ -150,7 +150,7 @@ pr
 #p:sepdev.swat-par			#c:separate Dev-Rates für Stadien 	
 #p:eqdev.swat-par			#c:gleiche Dev-Rates 
 #p:hourly.swat-par			#c:Tagesgang separate Dev-Rates 
-#p:hourly-eqdev.swat-par	#c:Tagesgang gleiche Dev-Rates	
+#p:hourly-eqdev.swat-par	        #c:Tagesgang gleiche Dev-Rates	
 -- 4 Szenarien / mit Bewertungsintervall
 
 [Set]	  					
@@ -158,7 +158,7 @@ pr
 #p:sepdev.swat-par			#c:separate Dev-Rates für Stadien 	
 #p:eqdev.swat-par			#c:gleiche Dev-Rates 
 #p:hourly.swat-par			#c:Tagesgang separate Dev-Rates 
-#p:hourly-eqdev.swat-par	#c:Tagesgang gleiche Dev-Rates	
+#p:hourly-eqdev.swat-par	       #c:Tagesgang gleiche Dev-Rates	
 -- 4 Szenarien / mit Parametersatz
 
 [Set] 
@@ -166,7 +166,7 @@ pr
 #p:sepdev.swat-par			#c:separate Dev-Rates für Stadien 	
 #p:eqdev.swat-par			#c:gleiche Dev-Rates 
 #p:hourly.swat-par			#c:Tagesgang separate Dev-Rates 
-#p:hourly-eqdev.swat-par	#c:Tagesgang gleiche Dev-Rates		  		 	
+#p:hourly-eqdev.swat-par	       #c:Tagesgang gleiche Dev-Rates		  		 	
 -- 4 Szenarien / mit Parametersatz  und Bewertungsintervall
 
 ```
