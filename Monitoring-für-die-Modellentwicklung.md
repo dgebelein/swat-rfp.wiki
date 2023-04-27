@@ -15,7 +15,7 @@ Ein "Populationsmonitoring", wie es für die Modellevaluierung in der Entwicklun
 - kein satzweiser Anbau (mit jedem neuen Satz verdichtet oder verdünnt sich die Population und ändert sich die Attraktivität der Fangpflanzen relativ zur Konkurrenz schlagartig)
 - auf Verfrühungsflächen in der Nähe achten (Überwinterungsstadien befinden sich auf den Kulturflächen vom Vorjahr)
 - sorgfältige Dokumentation der Rand- und Rahmenbedingungen (auch auf Anbau und Aktionen in der Nachbarschaft achten)
-- bei der Kohlfliege:  'Sandmethode' statt  Filzringe und nicht in einer Kultur mit aufliegenden Blättern (siehe auch [Monitoring für Modellkalibrierung](https://github.com/dgebelein/swat-rfp/wiki/Kohlfliegenmonitoring-f%C3%BCr-Modellkalibrierung))
+- bei der Kohlfliege:  'Sandmethode' statt  Filzringe und nicht in einer Kultur mit aufliegenden Blättern (siehe auch [Kohlfliegenmonitoring für Modellkalibrierung](https://github.com/dgebelein/swat-rfp/wiki/Kohlfliegenmonitoring-f%C3%BCr-Modellkalibrierung))
 - bei der Möhrenfliege: Für die erste Generation können Klebetafeln in der umliegenden Vegetation nützlich sein (siehe auch [Biologie Möhrenfliege](Biologie-Möhrenfliege))
 - **ganz wichtig:** fassen Sie nicht die Monitoringdaten verschiedener Standorte zu einem Datensatz zusammen
 
