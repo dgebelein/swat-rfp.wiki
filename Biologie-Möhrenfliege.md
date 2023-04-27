@@ -16,7 +16,7 @@ Die ca. 5 mm langen, hellbraunen Tönnchenpuppen liegen in bis zu 30 cm Tiefe (s
 
 **Fliegen**
 
-Die adulten Fliegen sind 4 - 5 mm lang, unbehaart, Brust und Körper sind schwarz, der Kopf ist gelb, die Augen rot, die Beine gelblich, die Flügel glasklar. Die Fliegen halten sich an windgeschützten Orten mit hoher Luftfeuchtigkeit auf (Büsche, hohe Vegetation) und fliegen nur zur Eiablage, bevorzugt am späten Nachmittag und frühen Abend, in den Möhrenbestand. Sie sind sehr standorttreu, mit Zuflug von weiter entfernten Flächen ist deshalb nicht zu rechnen.
+Die adulten Fliegen sind 4 - 5 mm lang, unbehaart, Brust und Körper sind schwarz, der Kopf ist gelb, die Augen rot, die Beine gelblich, die Flügel glasklar. Sie halten sich an windgeschützten Orten mit hoher Luftfeuchtigkeit auf (Büsche, hohe Vegetation) und fliegen nur zur Eiablage, bevorzugt am späten Nachmittag und frühen Abend, in den Möhrenbestand. Sie sind sehr standorttreu, mit Zuflug von weiter entfernten Flächen ist deshalb nicht zu rechnen.
 
 ## Wirtspflanzenkreis
 
