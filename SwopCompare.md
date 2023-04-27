@@ -1,17 +1,21 @@
-
+# SwopCompare
 
 ## Zweck und Ziel
-- Script-gesteuertes schnelles und einfaches Sichten einer beliebigen Anzahl von Swat-Datensätzen.  
+
+- Script-gesteuertes schnelles und einfaches Sichten einer beliebigen Anzahl von Swat-Datensätzen.  (Swat-Projekten)
 - Für jeden Datensatz werden die Trendkurven von realem Monitoring und Modellberechnungen gegenübergestellt.
 - Optionale zusätzliche Parametersätze definieren verschiedene Modell-Szenarien. Die Ergebnisse lassen sich anschließend direkt miteinander vergleichen.
 
 ![SwopCompare](https://github.com/dgebelein/swat-rfp/blob/master/img/swop-compare.png)
+
 ## Programm-Oberfläche und Bedienkonzept (Benutzerschnittstelle)
 
 ### Laden des Befehls-Scriptes
+
 "Load Command-File" lädt ein Anweisungs-Skript. Dieses muss vorher mit einem Editor erstellt worden sein (siehe weiter unten). Die im Skript definierten Datensätze sind anschließend auf der linken Seite  auswählbar. Es ist immer genau ein Datensatz aktiv - seine Resultate sind auf der rechten Seite dargestellt. Zwischen den Datensätzen wird mit einem einfachen Mausklick umgeschaltet.
 
 ### Visualisierung der Datensätze 
+
 Der Inhalt der Grafik auf der rechten Seite  hängt davon ab,  ob das Skript für einen Datensatz Modellszenarien enthält oder nicht: 
 
 - Im einfachen Fall **ohne Szenarien** sind die Trends von Monitoring  und Modell-Prognose (als 'Default' mit den voreingestellten Modellparametern) zu sehen.
@@ -38,7 +42,7 @@ Das Kontextmenü wird entweder mit einem Mausklick der rechten Maustaste oder du
 
 - "Drucken/ Pdf erstellen" gibt den aktuellen Inhalt der Anzeige mit weißem Hintergrund aus
 - die beiden "Quantifizierung"- Auswahlmöglichkeiten schalten zwischen den verschiedenen Methoden zur Quantifizierung und Fehlerwertberechnung um. (siehe hierzu auch den nächsten Absatz und den Artikel [Quantifizierung]())
-- "normalisierte Generationen anzeigen"(siehe auch [Normalisierung]()) verzichtet auf Quantifizierung und Fehlerwertberechnung. Die Kurve ist so gezeichnet, als ob jede Generation aus gleich vielen Individuen bestünde. So sind auch die sehr schwach ausfallenden Generationen zu sehen, die durch die Quantifizierung mithilfe des Monitorings "herunterskaliert" werden und deshalb sonst kaum zu erkennen wären.
+- "normalisierte Generationen anzeigen"(siehe auch [Normalisierung]()) verzichtet auf Quantifizierung und Fehlerwertberechnung. Die Kurve ist dann so gezeichnet, als ob jede Generation aus gleich vielen Individuen bestünde. So sind auch sehr schwach ausfallenden Generationen zu sehen, die durch den Quantifizierungsalgorithmus "herunterskaliert" werden und deshalb sonst kaum zu erkennen sind.
 
 #### Die Bedeutung des "Eval"-Wertes in den Legenden-Einträgen
 
@@ -51,13 +55,16 @@ was an dieser Stelle wichtig ist:
 - das Umschalten von "R" auf "B" demonstriert die Auswirkung der Berechnungsmethode auf die Quantifizierung
 - der Optimierungsalgorithmus in "Swop" verwendet die Berechnungsmetode "R".
 - die Zahlenwerte von "R" und "B" dürfen nicht miteinander verglichen werden, weil sie auf völlig verschiedene Weise berechnet werden.
-- wenn  der Bewertungszeitraum im AnweisungsScript eingeschränkt wird, bezieht sich der Fehlerwert nur auf dieses Zeitintervall - der restliche Zeitbereich (in der Grafik grau!) geht nicht in die Berechnung ein.
+- wenn  der Bewertungszeitraum im AnweisungsSkript eingeschränkt wird, bezieht sich der Fehlerwert nur auf dieses Zeitintervall - der restliche Zeitbereich (in der Grafik grau!) geht nicht in die Berechnung ein.
 
 #### Skalierung der Achsen
 
 Befindet sich der Mauszeiger sich auf einer der Achsen, verändert das Drehen am Mausrad ihre Skalierung:
+
 - die linke Achse (für Trends mit Monitoring und Modell-Prognosen) wird gestaucht oder gestreckt
+
 - die rechte Achse (für Wetterdaten) wird nach oben oder unten verschoben
+
 - bei der horizontale Zeitachse kann Anfangs- oder Endzeitpunkt verschoben werden, wenn sich der Mauszeiger rechts oder links neben der Achse befindet (auf die Form des Mauszeigers achten!)
 
   
@@ -88,9 +95,9 @@ Kennzeichnet den Beginn eines neuen **Datensatzes**.
 
 Die **erste Zeile** des Datensatzes...
 
--  *muss* die Dateinamen von **Monitoringdaten (eingeleitet mit "#m:")** und **Wetterdaten ("#w:")** enthalten.  Beide Dateien werden von Swat beim Generieren eines neuen Projektes angelegt und können auch mit Swat bearbeitet werden. Zu beachten ist, dass sich bei den Monitoringdaten die Dateiextensionen je nach Fliege unterscheiden.
-- *kann* den Bewertungszeitraum (zur Berechnung des Eval-Wertes) angegeben: ("**#d:**") Die Intervallangabe enthält keine Jahreszahl und muss zwingend im Format TT.MM-TT.MM vorliegen. Sie gilt auch für die optional folgenden Szenarien. Fehlt die explizite Angabe, wird der Eval-Wert für das gesamte Vegetationsjahr berechnet.
-- *kann* einen Parametersatz in Form einer Parameterdatei enthalten ("**#p:**"), der gleichermaßen auch für alle optional folgende Szenarien des gleichen Datensatzes gilt. Kommt ein Parameter aus diesem Parametersatz auch in einem Szenario vor, so wird er vom Szenario-Parameter überschrieben. Dieser gemeinsame Parametersatzes kann beispielsweise für eine Temperaturkorrektur genutzt werden, die für alle Szenarien des Datensatzes gleichermaßen gelten soll.
+-  *muss* die Dateinamen von **Monitoring- (eingeleitet mit "#m:")** und **Wetterdaten ("#w:")** enthalten.  Beide Dateien werden von Swat beim Generieren eines neuen Projektes angelegt und können auch mit Swat bearbeitet werden. Zu beachten ist, dass sich bei den Monitoringdaten die Dateiextensionen je nach Fliege unterscheiden.
+-  *kann* den Bewertungszeitraum (zur Berechnung des "Eval"-Wertes) angegeben: ("**#d:**") Die Intervallangabe enthält keine Jahreszahl und muss zwingend im Format TT.MM-TT.MM vorliegen. Sie gilt auch für die optional folgenden Szenarien. Fehlt die explizite Angabe, wird der "Eval"-Wert für das gesamte Vegetationsjahr berechnet.
+-  *kann* einen Parametersatz in Form einer Parameterdatei enthalten ("**#p:**"), der gleichermaßen auch für alle optional folgende Szenarien des gleichen Datensatzes gilt. Kommt ein Parameter aus diesem Parametersatz auch in einem Szenario vor, so wird er vom Szenario-Parameter überschrieben. Dieser gemeinsame Parametersatzes kann beispielsweise für eine Temperaturkorrektur genutzt werden, die für alle Szenarien des Datensatzes gleichermaßen gelten soll.
 
 die **nächsten Zeilen** bis zum Beginn des folgenden Datensatzes definieren **Szenarien**, die zusätzlich berechnet werden sollen. Jedes Szenario steht in einer eigenen Zeile und besteht aus zwei Anweisungen:
 
@@ -98,6 +105,13 @@ die **nächsten Zeilen** bis zum Beginn des folgenden Datensatzes definieren **S
 - "**#c:**"  ist optional und steht  vor einem beliebigen Text, der das Szenario beschreibt.  Der Text erscheint in der Legende des Szenarios.
 
 Die Anzahl der Szenarien pro Datensatz ist nicht limitiert, das Umschalten zwischen den Datensätzen dauert nur bei vielen Szenarien etwas länger, weil alle zunächst berechnet werden müssen, bevor die Anzeige aktualisiert wird.
+
+### Effektiv wirksame  Parameterwerte
+
+- Für die erste Kurve (mit der Bezeichnung "Default") gelten die Parameterwerte, die im Quellcode des Modells definiert sind, optional überschrieben vom Parametersatz, der in der ersten Zeile des  Datensatzes mit "#p:" referenziert wird.
+
+- Für die Szenarien gelten die resultierenden Parameterwerte der ersten Kurve, jeweils überschrieben vom im Szenario referenzierten Parametersatz
+- **Achtung:** Im Unterschied zu Swat bezieht SwopCompare den Parametersatz "swat-default.swat-par", der sich im Swat-Programmordner befindet und der die im Quellcode definierte Grundeinstellung der Modelle abändern kann, nicht ein.
 
 ### Speicherorte von Wetter- Monitoring- und Parameterdateien 
 
@@ -160,7 +174,7 @@ pr
 #p:eqdev.swat-par			#c:gleiche Dev-Rates 
 #p:hourly.swat-par			#c:Tagesgang separate Dev-Rates 
 #p:hourly-eqdev.swat-par	       #c:Tagesgang gleiche Dev-Rates	
--- 4 Szenarien / mit Parametersatz
+-- 4 Szenarien / mit gemeinsamem Parametersatz
 
 [Set] 
 #m:hö-2018.swat-mpr 		#w:hö-2018.swat-wea #p:hö.swat-par #d:01.03-18.07
@@ -168,10 +182,12 @@ pr
 #p:eqdev.swat-par			#c:gleiche Dev-Rates 
 #p:hourly.swat-par			#c:Tagesgang separate Dev-Rates 
 #p:hourly-eqdev.swat-par	       #c:Tagesgang gleiche Dev-Rates		  		 	
--- 4 Szenarien / mit Parametersatz  und Bewertungsintervall
+-- 4 Szenarien / mit gemeinsamem Parametersatz  und Bewertungsintervall
 
 ```
+
 ### Deklaration eines Szenarios
+
 Ein Szenario wird mit einer Swat-Parameterdatei deklariert. Für SwopCompare muss diese Datei im Swop-Ordner des Arbeitsverzeichnisses gespeichert sein und die Extension ".swat-par" haben. Im Skript wird der Name dieser Parameterdatei in der **"#p:"**- Anweisung referenziert.
 
 Die erste Zeile besteht aus dem Modell-Qualifier in eckigen Klammern, gefolgt von den Parametern mit Wertzuweisung (jeder in einer eigenen Zeile). Es müssen nur die vom Modell-Default abweichenden Parameter enthalten sein.
@@ -181,13 +197,16 @@ Die erste Zeile besteht aus dem Modell-Qualifier in eckigen Klammern, gefolgt vo
 ```
 [dr]
 UseEqualDevForm 	= true
-DevEqTmax		= 30.21
-DevEqTopt		= 25.6
-DevEqQ			= 1.48
-DevEqL			= 0.018
+DevEqTmax		    = 30.21
+DevEqTopt		    = 25.6
+DevEqQ			    = 1.48
+DevEqL			    = 0.018
 DevEqEggKmax		= 0.25
 DevEqLarvaKmax		= 0.089
 DevEqPupaKmax		= 0.052
 DevEqFlyKmax		= 0.057
 
 ```
+
+
+
