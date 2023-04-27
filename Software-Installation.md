@@ -5,7 +5,7 @@ Swat läuft unter Windows und benötigt das .NET-Framework in der Version 4.6 od
 
 ## Lokale Installation für einen einzelnen Nutzer
 
-Swat braucht keine gesonderte Installationsroutine, »entzippen« Sie einfach die Zip-Datei mit dem Swat-Release in einen Ordner Ihrer Wahl. Ein Doppelklick auf »Swat.exe« startet dann das Programm.
+Swat braucht keine gesonderte Installationsroutine, laden Sie die Zip-Datei mit dem neuesten Swat-Release herunter und »entzippen« Sie sie einfach in einen Ordner Ihrer Wahl. Ein Doppelklick auf »Swat.exe« startet dann das Programm.
 
 ## Installation im Netz
 
