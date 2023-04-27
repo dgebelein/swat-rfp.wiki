@@ -22,7 +22,7 @@ Die Tönnchenpuppe ist braun-glänzend und ca. 6 mm lang. Die Verpuppung findet 
 Adulte Fliegen sind grau und besitzen auf dem Thorax drei dunkle Streifen. In ihrem Aussehen ähneln sie Stubenfliegen, sind mit ca. 6 mm Länge jedoch etwas kleiner als diese. Ihre Hauptnahrung ist Nektar von Blütenpflanzen. Die Fliegen sind sehr mobil und können auf der Suche nach Wirtspflanzen, angelockt von ihrem Duft, mehrere Kilometer zurücklegen.
 
 ## Wirtspflanzenkreis
-Neben Rettich und Radies werden alle Kohlarten befallen. Besonders gefährdet sind schwach wachsende (Früh-) Sorten, sowie Blumenkohl, Broccoli und Kohlrabi. Auch einige Kruziferen-Unkräuter und wilder Kohl gehören zum Wirtspflanzenkreis, Winterraps kann im Herbst zum Populationsaufbau für das nächste Jahr beitragen. Vermutlich führt benachbarter Rapsanbau zu einer Zunahme der Populationsstärke der späteren Kohlfliegen-Generationen.
+Neben Rettich und Radies werden alle Kohlarten befallen. Besonders gefährdet sind schwach wachsende (Früh-) Sorten, sowie Blumenkohl, Brokkoli und Kohlrabi. Auch einige Kruziferen-Unkräuter und wilder Kohl gehören zum Wirtspflanzenkreis, Winterraps kann im Herbst zum Populationsaufbau für das nächste Jahr beitragen. Vermutlich führt benachbarter Rapsanbau zu einer Zunahme der Populationsstärke der späteren Kohlfliegen-Generationen.
 
 ## Schadsymptome
 Bedingt durch die Wurzelschäden schlappen die Pflanzen. Die Blätter sind blaugrau gefärbt. Bei starkem Befall können die Pflanzen völlig absterben. Besonders gefährdet sind die ersten Wochen nach der Pflanzung.
