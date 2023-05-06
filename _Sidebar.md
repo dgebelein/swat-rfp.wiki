@@ -6,6 +6,7 @@
   * [Speicherorte und Datei-Extensionen](https://github.com/dgebelein/swat-rfp/wiki/Speicherorte-und-Datei-Extensionen)
 * Arbeiten mit Swat
 * Funktionsbeschreibung Modell
+  * [Populations-und-Altersklassen-Matrix](https://github.com/dgebelein/swat-rfp/wiki/Populations--und-Altersklassen-Matrix)
 * Biologisches
   * [Biologie Kohlfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Kohlfliege)
   * [Biologie Möhrenfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-M%C3%B6hrenfliege)
