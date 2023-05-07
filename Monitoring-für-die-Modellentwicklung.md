@@ -27,4 +27,4 @@ Reales und prognostiziertes Monitoring werden in _Swat_ im Menüpunkt "Vergleich
 
 - weniger wichtig ist die absolute Höhe der Peaks
 
-Für die  KI-Module zur Modelloptimierung reicht der eher subjektive visuelle Kurvenvergleich nicht aus. Hier muss ein [Fehlerwert]()]() berechnet werden, der die Ähnlichkeit beider Kurven als quantitatives Maß angibt.
+Für die  KI-Module zur Modelloptimierung reicht der eher subjektive visuelle Kurvenvergleich nicht aus. Hier muss ein [Fehlerwert](https://github.com/dgebelein/swat-rfp/wiki/Fehlerwert-Berechnung-f%C3%BCr-die-Modell-Evaluierung) berechnet werden, der die Ähnlichkeit beider Kurven als quantitatives Maß angibt.
