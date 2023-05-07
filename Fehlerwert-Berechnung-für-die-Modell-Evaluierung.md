@@ -2,7 +2,7 @@
 
 Die Fehlerwertberechnung vergleicht die Kurvenverläufe von realem Monitoring mit den Modell-Vorhersagen. Der Fehler- (oder Evaluierungs-)  Wert beschreibt die Ähnlichkeit beider Kurven als Zahl und ist ein numerisches quantitatives Maß für die Güte des Modells. 
 
-## Wird wo gebraucht?
+## Der Fehlerwert wird wo benötigt?
 
 1. Quantifizierung der Populationsmatrix mithilfe von Monitoring-Daten
 
@@ -16,11 +16,11 @@ Bei der **Modell-Optimierung** ist das Ziel die richtige Vorhersage von Generati
 
 
 
-## Und wie berechnet?
+## Berechnungsmethode
 
 Ausgehend von den Terminen des realen Monitorings wird in der Populationsmatrix des Modells ein virtuelles Monitoring durchgeführt. Dadurch erhält man für jeden Monitoringtermin ein Wertepaar aus realem und prognostiziertem Fallenfang, dessen Zahlen im Idealfall möglichst nahe beieinander liegen sollten.
 
-Die bei der Regressionsrechnung häufig verwendete Berechnung der Fehlerquadratsumme (also die Summe aus den Quadraten der Differenz von realem und virtuellem Monitoring für jeden Termin) ist sehr anfällig für Ausreißer, wie sie beim realen Monitoring häufig zu beobachten sind (siehe hierzu auch [[Monitoring für die Modellentwicklung](https://github.com/dgebelein/swat-rfp/wiki/Monitoring-f%C3%BCr-die-Modellentwicklung)](https://github.com/dgebelein/swat-rfp/wiki/Monitoring-f%C3%BCr-die-Modellentwicklung)) und die den Gesamtfehler dominieren würden.
+Die bei der Regressionsrechnung häufig verwendete Berechnung der Fehlerquadratsumme (also die Summe aus den Quadraten der Differenz von realem und virtuellem Monitoring für jeden Termin) ist sehr anfällig für Ausreißer, wie sie beim realen Monitoring häufig zu beobachten sind (siehe hierzu auch [Monitoring für die Modellentwicklung](https://github.com/dgebelein/swat-rfp/wiki/Monitoring-f%C3%BCr-die-Modellentwicklung) und die den Gesamtfehler dominieren würden.
 
 Bei der **Quantifizierung** werden deshalb die Fehlerbeträge aufsummiert. Dies legt den Fokus auf Übereinstimmung in der Höhe, schwächt aber den Einfluss einzelner Ausreißer etwas ab.
 
