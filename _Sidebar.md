@@ -7,6 +7,7 @@
 * Arbeiten mit Swat
 * Funktionsbeschreibung Modell
   * [Populations-und-Altersklassen-Matrix](https://github.com/dgebelein/swat-rfp/wiki/Populations--und-Altersklassen-Matrix)
+  * [Fehlerwert-Berechnung für die Modell-Evaluierung](https://github.com/dgebelein/swat-rfp/wiki/Fehlerwert-Berechnung-f%C3%BCr-die-Modell-Evaluierung)
 * Biologisches
   * [Biologie Kohlfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Kohlfliege)
   * [Biologie Möhrenfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-M%C3%B6hrenfliege)
