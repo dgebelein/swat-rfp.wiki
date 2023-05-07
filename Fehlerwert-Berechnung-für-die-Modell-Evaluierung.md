@@ -1,6 +1,6 @@
 
 
-Die Fehlerwertberechnung vergleicht die Kurvenverläufe von realem Monitoring mit den Modell-Vorhersagen. Der Fehler- (oder Evaluierungs-)  Wert beschreibt die Ähnlichkeit beider Kurven als Zahl und dient als numerisches, quantitatives Maß für die Güte des Modells. 
+Die Fehlerwertberechnung vergleicht die Kurvenverläufe von realem Monitoring mit den Modell-Vorhersagen. Der Fehler- (oder Evaluierungs-)  Wert beschreibt die Ähnlichkeit beider Kurven als Zahl und ist ein numerisches quantitatives Maß für die Güte des Modells. 
 
 ## Wird wo gebraucht?
 
