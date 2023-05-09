@@ -4,25 +4,23 @@ Die Fehlerwertberechnung vergleicht die Kurvenverläufe von realem Monitoring mi
 
 ## Der Fehlerwert wird wo benötigt?
 
-1. Quantifizierung der Populationsmatrix mithilfe von Monitoring-Daten
+1. **Quantifizierung der Populationsmatrix mithilfe von Monitoring-Daten**
+Hier geht es um die Suche nach den Skalierungsfaktoren für jede Generation, die auch bei sich überlappenden Generationen das Niveau der  Modell-Vorhersage bestmöglich an die Fallenfänge durch das Monitoring  adaptiert - der Fokus liegt also primär auf der Höhe der Kurven
 
-2. Modell-Optimierung durch Adaption der Modellparameter
+2. **Modell-Optimierung durch Adaption der Modellparameter**
+Hier ist das Ziel die richtige Vorhersage von Generations-Beginn und -Ende, sowie die Lage der Peaks (aber nicht unbedingt ihre genaue Höhe).
 
 Für beide Aufgaben wird das Nelder-Meade-Verfahren eingesetzt. Dieses braucht einen numerischen Fehlerwert, der bei der Suche nach den optimalen Variablen die Richtung weist. Das Verfahren ist dabei nicht an eine bestimmte Methode der Fehlerwert-Berechnung gebunden. Wichtig ist nur, dass der Fehler mit besserer Anpassung kleiner wird, d. h. das Ziel der Suche wird schlussendlich durch die Methode der Fehlerwert-Berechnung definiert und muss sich in ihr repräsentieren.
-
-Bei der **Quantifizierung** geht es um die Suche nach den Skalierungsfaktoren für jede Generation, die auch bei sich überlappenden Generationen das Niveau der  Modell-Vorhersage bestmöglich an die Fallenfänge durch das Monitoring  adaptiert - es geht hier also primär um die Höhe der Kurven
-
-Bei der **Modell-Optimierung** ist das Ziel die richtige Vorhersage von Generations-Beginn und -Ende, sowie die Lage der Peaks (aber nicht unbedingt ihre genaue Höhe).
 
 
 
 ## Berechnungsmethode
 
-Ausgehend von den Terminen des realen Monitorings wird in der Populationsmatrix des Modells ein virtuelles Monitoring durchgeführt. Dadurch erhält man für jeden Monitoringtermin ein Wertepaar aus realem und prognostiziertem Fallenfang, dessen Zahlen im Idealfall möglichst nahe beieinander liegen sollten.
+Ausgehend von den Terminen des realen Monitorings wird in der Populationsmatrix des Modells ein virtuelles Monitoring durchgeführt. Dadurch erhält man für jeden Monitoringtermin ein Wertepaar aus realem und prognostiziertem Fallenfang, dessen Zahlen im Idealfall möglichst nahe beieinander liegen sollten. Die Aufgabe ist also vergleichbar mit der Bestimmung des Determinationskoeffizienten (R-Quadrat)  bei der Berechnung einer Regressionsgeraden.
 
-Die bei der Regressionsrechnung häufig verwendete Berechnung der Fehlerquadratsumme (also die Summe aus den Quadraten der Differenz von realem und virtuellem Monitoring für jeden Termin) ist sehr anfällig für Ausreißer, wie sie beim realen Monitoring häufig zu beobachten sind (siehe hierzu auch [Monitoring für die Modellentwicklung](https://github.com/dgebelein/swat-rfp/wiki/Monitoring-f%C3%BCr-die-Modellentwicklung) und die den Gesamtfehler dominieren würden.
+Die bei der Regressionsrechnung häufig verwendete Berechnung der Fehlerquadratsumme (also die Summe aus den Quadraten der Differenz von realem und virtuellem Monitoring für jeden Termin) ist aber sehr anfällig für Ausreißer, die beim realen Monitoring häufig zu beobachten sind (siehe hierzu auch [Monitoring für die Modellentwicklung](https://github.com/dgebelein/swat-rfp/wiki/Monitoring-f%C3%BCr-die-Modellentwicklung)) und die den Gesamtfehler dominieren würden.
 
-Bei der **Quantifizierung** werden deshalb die Fehlerbeträge aufsummiert. Dies legt den Fokus auf Übereinstimmung in der Höhe, schwächt aber den Einfluss einzelner Ausreißer etwas ab.
+Für die **Quantifizierung** werden deshalb die Fehlerbeträge aufsummiert. Dies legt den Fokus auf Übereinstimmung in der Höhe, schwächt aber den Einfluss einzelner Ausreißer etwas ab.
 
 Die Fehlerwertberechnung für die **Modell-Optimierung** rechnet degegen mit Summe der Fehlerrelationen: Hierzu wird zu beiden Werten des Wertepaares jeweils 1 addiert, um Divisionen durch 0 zu vermeiden und anschließend der größere durch den kleineren Wert geteilt. So leisten bereits kleine Abweichungen bei den niedrigen Fangzahlen, wie sie zu Beginn und Ende einer Generation zu beobachten sind,  adäquate Beiträge zum Gesamtfehler.
 
