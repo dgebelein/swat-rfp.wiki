@@ -11,4 +11,4 @@ Es hat sich gezeigt, dass die Populationsdynamik der Gemüsefliegen in ihrem *ch
 
 Die Modelle berechnen mit fiktiven Voreinstellungen und groben Schätzwerten für die unbekannten Größen eine Populationsmatrix, die aber zunächst noch eher abstrakter Natur ist. Es schließt sich ein mehrstufiger Prozess an, in dessen Verlauf sich die unbekannten Größen praktisch »herauskürzen« und an dessen Ende dann keine Individuenzahlen mehr, sondern prognostizierte Fallenfänge stehen.
 
-Welche Schritte auf dem Weg von Wetterdaten zum Modell-Output notwendig sind, ist unter [Funktionsbeschreibung:Grundstruktur](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung%20Grundstruktur) beschrieben
+Welche Schritte auf dem Weg von Wetterdaten zum Modell-Output notwendig sind, ist unter [Funktionsbeschreibung: Grundstruktur](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung%20Grundstruktur) beschrieben
