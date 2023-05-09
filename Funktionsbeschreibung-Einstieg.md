@@ -10,4 +10,4 @@ Die Modelle brauchen für ihre internen Kalkulationen außer Wetterdaten durchau
 
 Die Modelle berechnen mit fiktiven Voreinstellungen und groben Schätzwerten für diese unbekannten Größen eine Populationsmatrix, die aber zunächst noch eher abstrakter Natur ist. Es schließt sich ein mehrstufiger Prozess an, während dessen sich die unbekannten Größen praktisch »herauskürzen« und an dessen Ende dann keine Individuenzahlen mehr, sondern prognostizierte Fallenfänge stehen.
 
-Welche Schritte auf dem Weg von Wetterdaten zum Modell-Output notwendig sind, ist unter [Datenfluss](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung%20Datenfluss) beschrieben
+Welche Schritte auf dem Weg von Wetterdaten zum Modell-Output notwendig sind, ist unter [Funktionsbeschreibung Datenfluss](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung%20Datenfluss) beschrieben
