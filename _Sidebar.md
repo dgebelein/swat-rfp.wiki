@@ -6,7 +6,8 @@
   * [Speicherorte und Datei-Extensionen](https://github.com/dgebelein/swat-rfp/wiki/Speicherorte-und-Datei-Extensionen)
 * Arbeiten mit Swat
 * Funktionsbeschreibung Modell
-  * [Funktionsbescheibung Einstieg](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Einstieg)
+  * [Funktionsbescheibung: Einstieg](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Einstieg)
+  * [Funktionsbescheibung: Datenfluss](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Datenfluss)
   * [Populations-und-Altersklassen-Matrix](https://github.com/dgebelein/swat-rfp/wiki/Populations--und-Altersklassen-Matrix)
   * [Fehlerwert-Berechnung für die Modell-Evaluierung](https://github.com/dgebelein/swat-rfp/wiki/Fehlerwert-Berechnung-f%C3%BCr-die-Modell-Evaluierung)
 * Biologisches
