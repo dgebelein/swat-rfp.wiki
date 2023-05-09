@@ -2,7 +2,7 @@ Der Weg von Wetterdaten bis zur Prognose umfasst vier Schritte. Ab dem dritten S
 
 ### 1. Individuen durchrechnen
 
-Swat baut auf dem Konzept der individuenbasierte Modellierung auf, d. h. es rechnet den Leben und Entwicklung vieler einzelner Tiere durch.  Als Dateninput sind hierfür nur Wetterdaten nötig, für viele andere Rechengrößen werden Schätzwerte eingesetzt. Das Ergebnis dieser Berechnungen ist die [Populationsmatrix](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbescheibung-Populationsmatrix), also eine Tabelle mit nach Entwicklungsstadium und Generation aufgeschlüsselten Individuenzahlen für jeden Tag des Simulationszeitraumes. Diese Matrix ist in ihrer Rohfassung für den Programmnutzer noch nicht nutzbar, sie ist aber die Grundlage aller weiteren Bearbeitungsschritte
+Swat baut auf dem Konzept der [individuenbasierte Modellierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbescheibung-abm) auf, d. h. es rechnet den Leben und Entwicklung vieler einzelner Tiere durch.  Als Dateninput sind hierfür nur Wetterdaten nötig, für viele andere Rechengrößen werden Schätzwerte eingesetzt. Das Ergebnis dieser Berechnungen ist die [Populationsmatrix](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbescheibung-Populationsmatrix), also eine Tabelle mit nach Entwicklungsstadium und Generation aufgeschlüsselten Individuenzahlen für jeden Tag des Simulationszeitraumes. Diese Matrix ist in ihrer Rohfassung für den Programmnutzer noch nicht nutzbar, sie ist aber die Grundlage aller weiteren Bearbeitungsschritte
 
 ### 2. Normalisierung
 
@@ -14,4 +14,4 @@ Die [Quantifizierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschr
 
 ### 4. virtuelles Monitoring
 
-Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Reale und modellierte Fänge können im Menüpunkt Vergleich/Prognose gegenübergestellt und zur Modellvalidierung oder zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
+Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Reale und modellierte Fänge können so im Menüpunkt Vergleich/Prognose gegenübergestellt und zur Modellvalidierung oder zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
