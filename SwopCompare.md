@@ -41,12 +41,12 @@ Steht der Mauszeiger über bestimmten Beschriftungen in der Grafik, werden zusä
 Das Kontextmenü wird entweder mit einem Mausklick der rechten Maustaste oder durch einen Klick auf die drei Linien in der rechten oberen Fensterecke aufgerufen:
 
 - "Drucken/ Pdf erstellen" gibt den aktuellen Inhalt der Anzeige mit weißem Hintergrund aus
-- die beiden "Quantifizierung"- Auswahlmöglichkeiten schalten zwischen den verschiedenen Methoden zur Quantifizierung und Fehlerwertberechnung um. (siehe hierzu auch den nächsten Absatz und den Artikel [Quantifizierung]())
-- "normalisierte Generationen anzeigen"(siehe auch [Normalisierung]()) verzichtet auf Quantifizierung und Fehlerwertberechnung. Die Kurve ist dann so gezeichnet, als ob jede Generation aus gleich vielen Individuen bestünde. So sind auch sehr schwach ausfallenden Generationen zu sehen, die durch den Quantifizierungsalgorithmus "herunterskaliert" werden und deshalb sonst kaum zu erkennen sind.
+- die beiden "Quantifizierung"- Auswahlmöglichkeiten schalten zwischen den verschiedenen Methoden zur Quantifizierung und Fehlerwertberechnung um. (siehe hierzu auch den nächsten Absatz und den Artikel [Quantifizierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Quantifizierung))
+- "normalisierte Generationen anzeigen"(siehe auch [Normalisierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Normalisierung)) verzichtet auf Quantifizierung und Fehlerwertberechnung. Die Kurve ist dann so gezeichnet, als ob jede Generation aus gleich vielen Individuen bestünde. So sind auch sehr schwach ausfallenden Generationen zu sehen, die durch den Quantifizierungsalgorithmus "herunterskaliert" werden und deshalb sonst kaum zu erkennen sind.
 
 #### Die Bedeutung des "Eval"-Wertes in den Legenden-Einträgen
 
-Sowohl Quantifizierung als auch Modelloptimierung durchlaufen einen Prozess, bei dem die Bewertung der Ähnlichkeit der Kurvenverläufe von berechneten Prognosen und dem realen Monitoring eine Schlüsselrolle spielt.  Zum Vergleich der Kurven wird ein Fehlerwert berechnet, der als Maß der Übereinstimmung dient. Wie dieser Wert berechnet wird, ist in [Fehlerwert-Berechnung für Modell-Evaluierung]() beschrieben. 
+Sowohl Quantifizierung als auch Modelloptimierung durchlaufen einen Prozess, bei dem die Bewertung der Ähnlichkeit der Kurvenverläufe von berechneten Prognosen und dem realen Monitoring eine Schlüsselrolle spielt.  Zum Vergleich der Kurven wird ein Fehlerwert berechnet, der als Maß der Übereinstimmung dient. Wie dieser Wert berechnet wird, ist in [Fehlerwert-Berechnung für Modell-Evaluierung](https://github.com/dgebelein/swat-rfp/wiki/Fehlerwert-Berechnung-f%C3%BCr-die-Modell-Evaluierung) beschrieben. 
 
 was an dieser Stelle wichtig ist:
 
@@ -55,7 +55,7 @@ was an dieser Stelle wichtig ist:
 - das Umschalten von "R" auf "B" demonstriert die Auswirkung der Berechnungsmethode auf die Quantifizierung
 - der Optimierungsalgorithmus in "Swop" verwendet die Berechnungsmetode "R".
 - die Zahlenwerte von "R" und "B" dürfen nicht miteinander verglichen werden, weil sie auf völlig verschiedene Weise berechnet werden.
-- wenn  der Bewertungszeitraum im AnweisungsSkript eingeschränkt wird, bezieht sich der Fehlerwert nur auf dieses Zeitintervall - der restliche Zeitbereich (in der Grafik grau!) geht nicht in die Berechnung ein.
+- wenn  der Bewertungszeitraum im Skript eingeschränkt wird, bezieht sich der Fehlerwert nur auf dieses Zeitintervall - der restliche Zeitbereich (in der Grafik grau!) geht nicht in die Berechnung ein.
 
 #### Skalierung der Achsen
 
