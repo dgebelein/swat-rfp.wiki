@@ -14,4 +14,4 @@ Die [Quantifizierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschr
 
 ### 4. virtuelles Monitoring
 
-Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Reale und modellierte Fänge können so im Menüpunkt Vergleich/Prognose gegenübergestellt und zur Modellvalidierung oder zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
+Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung--virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Reale und modellierte Fänge können so im Menüpunkt Vergleich/Prognose gegenübergestellt und zur Modellvalidierung oder zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
