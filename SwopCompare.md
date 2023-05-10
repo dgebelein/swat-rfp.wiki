@@ -2,7 +2,7 @@
 
 ## Zweck und Ziel
 
-- Script-gesteuertes schnelles und einfaches Sichten einer beliebigen Anzahl von Swat-Datensätzen.  (Swat-Projekten)
+- Skript-gesteuertes schnelles und einfaches Sichten einer beliebigen Anzahl von Swat-Datensätzen.  (Swat-Projekten)
 - Für jeden Datensatz werden die Trendkurven von realem Monitoring und Modellberechnungen gegenübergestellt.
 - Optionale zusätzliche Parametersätze definieren verschiedene Modell-Szenarien. Die Ergebnisse lassen sich anschließend direkt miteinander vergleichen.
 
@@ -10,7 +10,7 @@
 
 ## Programm-Oberfläche und Bedienkonzept (Benutzerschnittstelle)
 
-### Laden des Befehls-Scriptes
+### Laden des Befehls-Skriptes
 
 "Load Command-File" lädt ein Anweisungs-Skript. Dieses muss vorher mit einem Editor erstellt worden sein (siehe weiter unten). Die im Skript definierten Datensätze sind anschließend auf der linken Seite  auswählbar. Es ist immer genau ein Datensatz aktiv - seine Resultate sind auf der rechten Seite dargestellt. Zwischen den Datensätzen wird mit einem einfachen Mausklick umgeschaltet.
 
