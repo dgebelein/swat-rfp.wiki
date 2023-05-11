@@ -6,7 +6,7 @@ Swat baut auf dem Konzept der [individuenbasierte Modellierung](https://github.c
 
 ### 2. Normalisierung
 
-Die [Normalisierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Normalisierung) egalisiert in der Populationsmatrix die Individuenzahlen für die einzelnen Generationen. Dies extrahiert die chronologischen Informationen aus der Populationsmatrix. Das Ergebnis wird in Swat im Menüpunkt Populationsdynamik dargestellt.
+Die [Normalisierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Normalisierung) egalisiert in der Populationsmatrix die Individuenzahlen für die einzelnen Generationen. Dies extrahiert die chronologischen Informationen aus der Populationsmatrix. Das Ergebnis wird in Swat in der Ansicht [Populationsdynamik](https://github.com/dgebelein/swat-rfp/wiki/Ansicht-Populationsdynamik) dargestellt.
 
 ### 3. Quantifizierung
 
@@ -14,4 +14,4 @@ Die [Quantifizierung](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschr
 
 ### 4. virtuelles Monitoring
 
-Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung--virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Reale und modellierte Fänge können so im Menüpunkt Vergleich/Prognose gegenübergestellt und zur Modellvalidierung oder zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
+Das [virtuelle Monitoring](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung--virtuelles-Monitoring) berechnet aus der quantifizierten Populationsmatrix Fallenfänge für die Termine des realen Monitorings. Modellierte Fänge können so in der Ansicht [Vergleich/Prognose](https://github.com/dgebelein/swat-rfp/wiki/Ansicht-Vergleich-Prognose) mit den realen Fängen verglichen und zur Modellvalidierung oder durch Extrapolation zum Prognostizieren zukünftiger Fallenfänge genutzt werden.
