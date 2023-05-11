@@ -9,6 +9,7 @@
   * [Einstieg](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Einstieg)
   * [Grundstruktur](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Grundstruktur)
   * [Populations-und-Altersklassen-Matrix](https://github.com/dgebelein/swat-rfp/wiki/Populations--und-Altersklassen-Matrix)
+  * [Normalisierung der Populationsmatrix](https://github.com/dgebelein/swat-rfp/wiki/Funktionsbeschreibung-Normalisierung)
   * [Fehlerwert-Berechnung für die Modell-Evaluierung](https://github.com/dgebelein/swat-rfp/wiki/Fehlerwert-Berechnung-f%C3%BCr-die-Modell-Evaluierung)
 * Biologisches
   * [Biologie Kohlfliege](https://github.com/dgebelein/swat-rfp/wiki/Biologie-Kohlfliege)
