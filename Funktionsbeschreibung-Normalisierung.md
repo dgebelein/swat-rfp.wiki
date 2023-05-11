@@ -4,7 +4,7 @@ Die Modelle müssen die Dynamik einer Insekten-Populationen berechnen, ohne Info
 
 Bei drei oder mehr Generationen im Jahr und dem großen Vermehrungspotential von Insekten können sich die Individuenzahlen der berechneten [Populationsmatrix](https://github.com/dgebelein/swat-rfp/wiki/Populations--und-Altersklassen-Matrix) zwischen den Generationen dann bei entsprechendem Wetter um mehrere Größenordnungen unterscheiden. Solche Zahlen lassen sich anschließend nicht mehr sinnvoll in einer gemeinsamen Grafik darstellen. Wenn sich die Generationen dann auch noch überschneiden, dominieren die Niveauunterschiede die Kurvenverläufe und die eigentlich erwünschten Informationen wie Beginn, Höhepunkt und Ende der Generationen sind kaum noch erkennbar.
 
-## Was bewirkt die Normalisierung?
+### Was bewirkt die Normalisierung?
 
 Die Normalisierung transformiert die beim Durchrechnen der Individuen entstandene Populationsmatrix so, als ob die Individuenzahlen der einzelnen Generationen identisch wären. Die Elemente der normalisierten Matrix befinden sich so alle auf vergleichbarem Niveau und geben, spaltenweise als Kurven gezeichnet, die chronologische Dynamik mit der Abfolge der Generationen und dem Auftreten der einzelnen Entwicklungsstadien gut wieder.
 
