@@ -13,7 +13,7 @@ Die Matrix enthält für jede Kombination aus Entwicklungsstadium und Generation
 
 - in Swat visualisiert der Menüpunkt "Populationsdynamik" die normalisierte Populationsmatrix als Kurvendiagramm.
 
-- Die Datei-Ausgabe ist über das Kontextmenü in der Darstellung 'Populationsdynamik' in der Form von Rohdaten oder als normalisierte Tabelle möglich. Die Werte-Tabelle wird nach Auswahl des Menüpunktes ohne weitere Rückfrage im Ordner "Reports" des Swat-Arbeitsverzeichnisses im "csv"-Format abgelegt.
+- Die Datei-Ausgabe ist über das Kontextmenü in der Darstellung 'Populationsdynamik' in der Form von Rohdaten oder als normalisierte Tabelle möglich. Die Werte-Tabelle wird nach Auswahl des Menüpunktes ohne weitere Rückfrage im Ordner "Reports" des Swat-Arbeitsverzeichnisses im "csv"-Format abgelegt und kann mit jeder Tabellenkalkulation geladen werden.
 
  **Wie  ist die Tabelle zu lesen?**
 
